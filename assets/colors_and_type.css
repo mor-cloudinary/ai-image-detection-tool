@@ -1,0 +1,431 @@
+/**
+ * Cloudinary Marketing & Website Design System
+ * colors_and_type.css — Design tokens
+ * Source: Marketing and website design system.fig (Figma)
+ */
+
+/* ─────────────────────────────────────────────
+   Self-hosted Inter font faces (fonts/ directory)
+   Roboto Mono: CDN (no local file supplied)
+───────────────────────────────────────────── */
+/* Roboto Mono — upright 400/500 not in uploaded files; CDN covers those weights only */
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500&display=swap');
+
+@font-face {
+  font-family: 'Roboto Mono';
+  src: url('fonts/RobotoMono-ExtraLight.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Roboto Mono';
+  src: url('fonts/RobotoMono-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Roboto Mono';
+  src: url('fonts/RobotoMono-Italic-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Roboto Mono';
+  src: url('fonts/RobotoMono-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Roboto Mono';
+  src: url('fonts/RobotoMono-ExtraLightItalic.ttf') format('truetype');
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Roboto Mono';
+  src: url('fonts/RobotoMono-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('fonts/Inter-VariableFont_slnt_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+/* Static weights as fallbacks for environments that prefer them */
+@font-face {
+  font-family: 'Inter';
+  src: url('fonts/Inter-Thin.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('fonts/Inter-ExtraLight.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('fonts/Inter-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('fonts/Inter-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('fonts/Inter-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('fonts/Inter-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('fonts/Inter-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('fonts/Inter-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('fonts/Inter-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ─────────────────────────────────────────────
+   COLOR TOKENS — Base Palette
+───────────────────────────────────────────── */
+:root {
+  /* ── Primary: Sky Blue ── */
+  --color-sky-blue:       #0095FF;  /* Primary brand blue */
+  --color-sky-blue-dark:  #007DD6;  /* Hover/pressed state */
+  --color-sky-blue-10:    #E6F5FF;
+  --color-sky-blue-20:    #C2E5FF;
+  --color-sky-blue-30:    #99D3FF;
+  --color-sky-blue-40:    #66BAFF;
+  --color-sky-blue-50:    #0095FF;  /* Base */
+  --color-sky-blue-60:    #007DD6;
+  --color-sky-blue-70:    #0062A8;
+  --color-sky-blue-80:    #004D85;
+  --color-sky-blue-90:    #003361;
+
+  /* ── Cloudinary Blue (Brand Identity) ── */
+  --color-cloudinary-blue: #3448C5;  /* rgb(52,72,197) */
+
+  /* ── Dark / Navy backgrounds ── */
+  --color-cetacean-blue:  #1B295D;  /* rgb(27,41,93) */
+  --color-aegean-blue:    #23436A;  /* rgb(35,67,106) */
+  --color-bg-dark:        #0C163B;  /* darkest nav/footer background */
+  --color-deep-blue:      #1C1B1F;  /* rgb(28,27,31) */
+  --color-dark-navy:      #0E1A27;  /* rgb(14,26,39) */
+  --color-midnight:       #101926;  /* rgb(16,25,38) */
+
+  /* ── Accent / Secondary ── */
+  --color-turquoise:      #48C4D8;  /* rgb(72,196,216) */
+  --color-turquoise-light:#6CC0D4;  /* rgb(108,192,212) */
+  --color-teal:           #60CFB7;  /* rgb(96,207,183) */
+  --color-green:          #D5FDA1;  /* rgb(213,253,161) — lime green */
+  --color-green-dark:     #66A83C;  /* dark green */
+  --color-purple:         #A15EE4;  /* rgb(161,94,228) */
+  --color-pink:           #FE5981;  /* rgb(254,89,129) */
+
+  /* ── Greys ── */
+  --color-grey-900:       #27292F;  /* rgb(39,41,47) — near-black text */
+  --color-grey-800:       #363D45;  /* rgb(54,61,69) — body text */
+  --color-grey-700:       #616A74;  /* rgb(97,106,116) */
+  --color-grey-500:       #8D97A2;  /* rgb(141,151,162) */
+  --color-grey-300:       #BCC5CF;  /* rgb(188,197,207) */
+  --color-grey-200:       #D5DDE6;  /* rgb(213,221,230) */
+  --color-grey-100:       #E3E9EF;  /* rgb(227,233,239) */
+  --color-grey-50:        #F7F8FA;  /* near-white surface */
+
+  /* ── Whites & Surfaces ── */
+  --color-white:          #FFFFFF;
+  --color-surface-white:  #FFFFFF;
+  --color-surface-light:  #F7F8FA;
+
+  /* ─────────────────────────────────────────────
+     SEMANTIC COLOR TOKENS
+  ───────────────────────────────────────────── */
+  --color-brand-primary:  var(--color-sky-blue);
+  --color-brand-secondary: var(--color-cloudinary-blue);
+
+  --color-bg-dark:        #0C163B;
+  --color-bg-light:       var(--color-white);
+  --color-bg-subtle:      var(--color-grey-50);
+
+  --color-fg-default:     var(--color-grey-800);
+  --color-fg-dark:        var(--color-grey-900);
+  --color-fg-muted:       var(--color-grey-700);
+  --color-fg-subtle:      var(--color-grey-500);
+  --color-fg-on-dark:     var(--color-white);
+  --color-fg-heading:     var(--color-night);
+  --color-fg-heading-light: var(--color-night); /* on light bg */
+  --color-fg-heading-dark: var(--color-white);  /* on dark bg */
+
+  --color-link:           var(--color-sky-blue);
+  --color-link-hover:     var(--color-sky-blue-dark);
+  --color-border:         var(--color-grey-100);
+  --color-border-strong:  var(--color-grey-300);
+
+  --color-btn-primary-bg: var(--color-sky-blue);
+  --color-btn-primary-text: var(--color-white);
+  --color-btn-secondary-bg: transparent;
+  --color-btn-secondary-border: var(--color-white);
+
+  /* ─────────────────────────────────────────────
+     SHADOW TOKENS
+  ───────────────────────────────────────────── */
+  /* On white backgrounds */
+  --shadow-dark:          0px 8px 32px rgba(12,22,59,0.20), 0px 2px 8px rgba(12,22,59,0.12);
+  --shadow-medium:        0px 4px 16px rgba(12,22,59,0.10), 0px 1px 4px rgba(12,22,59,0.06);
+  --shadow-light:         0px 1px 1px rgba(195,200,213,0.10), 0px 6px 36px rgba(12,22,59,0.05);
+
+  /* On dark backgrounds */
+  --highlight-light:      0px 0px 0px 1px rgba(255,255,255,0.14), 0px 4px 20px rgba(255,255,255,0.07);
+  --highlight-medium:     0px 0px 0px 1px rgba(255,255,255,0.08), 0px 2px 10px rgba(255,255,255,0.04);
+  --highlight-subtle:     0px 0px 0px 1px rgba(255,255,255,0.04);
+
+  
+
+  /* ─────────────────────────────────────────────
+     SPACING TOKENS
+  ───────────────────────────────────────────── */
+  --space-1:   2px;
+  --space-2:   4px;
+  --space-3:   8px;
+  --space-4:  12px;
+  --space-5:  16px;
+  --space-6:  20px;
+  --space-7:  24px;
+  --space-8:  32px;
+  --space-9:  40px;
+
+  /* ─────────────────────────────────────────────
+     BORDER RADIUS TOKENS
+  ───────────────────────────────────────────── */
+  --radius-1:   4px;
+  --radius-2:   8px;
+  --radius-3:  12px;
+  --radius-4:  16px;
+  --radius-5:  20px;
+  --radius-6:  24px;
+  --radius-7:  32px;   /* Pill buttons */
+
+  /* Semantic aliases */
+  --radius-btn:        32px;
+  --radius-card-large: 32px;
+  --radius-card:       16px;
+  --radius-card-small:  8px;
+  --radius-badge:       4px;
+  --radius-input:       8px;
+
+  /* ─────────────────────────────────────────────
+     TYPOGRAPHY TOKENS
+  ───────────────────────────────────────────── */
+
+  /* Font families */
+  --font-sans:   'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono:   'Roboto Mono', 'Courier New', monospace;
+
+  /* Font weights */
+  --fw-extralight: 200;
+  --fw-light:      300;
+  --fw-regular:    400;
+  --fw-medium:     500;
+  --fw-semibold:   600;
+  --fw-bold:       700;
+  --fw-extrabold:  800;
+
+  /* ── Desktop Type Scale (base 16px, ratio 1.309) ── */
+  /* Headings */
+  --text-h1:       61px;
+  --text-h2:       47px;
+  --text-h3:       36px;
+  --text-h4:       27px;
+  --text-h5:       21px;
+  --text-h6:       16px;
+
+  /* Body */
+  --text-body-lg:  21px;
+  --text-body:     16px;
+  --text-body-sm:  12px;
+
+  /* Special */
+  --text-eyebrow:    16px;
+  --text-eyebrow-sm: 12px;
+  --text-btn-lg:     18px;
+  --text-btn:        16px;
+  --text-btn-sm:     12px;
+  --text-code:       16px;
+  --text-code-sm:    12px;
+
+  /* Display */
+  --text-display-xl: 104px;
+  --text-display-lg: 61px;
+  --text-display-md: 47px;
+
+  /* Line heights */
+  --lh-display:  1.2;
+  --lh-heading:  1.2;
+  --lh-body:     1.5;
+  --lh-tight:    1.0;
+  --lh-snug:     1.25;
+
+  /* ── Page Layout ── */
+  --page-max-width: 1440px;
+  --page-padding:   112px;
+  --page-padding-md: 64px;
+  --page-padding-sm: 24px;
+}
+
+/* ─────────────────────────────────────────────
+   BASE SEMANTIC ELEMENT STYLES
+───────────────────────────────────────────── */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-body);
+  color: var(--color-fg-default);
+  background-color: var(--color-bg-light);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  text-wrap: pretty;
+}
+
+h1 {
+  font-family: var(--font-sans);
+  font-size: var(--text-h1);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-heading);
+  color: var(--color-fg-heading);
+  letter-spacing: -0.02em;
+}
+h2 {
+  font-family: var(--font-sans);
+  font-size: var(--text-h2);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-heading);
+  color: var(--color-fg-heading);
+  letter-spacing: -0.01em;
+}
+h3 {
+  font-family: var(--font-sans);
+  font-size: var(--text-h3);
+  font-weight: var(--fw-light);
+  line-height: var(--lh-heading);
+  color: var(--color-fg-heading);
+}
+h4 {
+  font-family: var(--font-sans);
+  font-size: var(--text-h4);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-heading);
+  color: var(--color-fg-heading);
+}
+h5 {
+  font-family: var(--font-sans);
+  font-size: var(--text-h5);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-heading);
+  color: var(--color-fg-heading);
+}
+h6 {
+  font-family: var(--font-sans);
+  font-size: var(--text-h6);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-heading);
+  color: var(--color-fg-heading);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+p {
+  font-size: var(--text-body);
+  line-height: var(--lh-body);
+  color: var(--color-fg-default);
+}
+
+a {
+  color: var(--color-link);
+  font-weight: var(--fw-bold);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+a:hover { color: var(--color-link-hover); }
+
+code, pre {
+  font-family: var(--font-mono);
+  font-size: var(--text-code);
+  background: var(--color-grey-50);
+  border-radius: var(--radius-badge);
+}
+
+/* ── Eyebrow utility ── */
+.eyebrow {
+  font-size: var(--text-eyebrow);
+  font-weight: var(--fw-bold);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-night);
+  line-height: var(--lh-heading);
+}
+.eyebrow-sm {
+  font-size: var(--text-eyebrow-sm);
+  font-weight: var(--fw-bold);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ── Responsive mobile headings ── */
+@media (max-width: 768px) {
+  h1 { font-size: 32px; }
+  h2 { font-size: 29px; }
+  h3 { font-size: 26px; }
+  h4 { font-size: 23px; }
+  h5 { font-size: 20px; }
+  h6 { font-size: 18px; }
+  :root {
+    --page-padding: var(--page-padding-sm);
+  }
+}

@@ -1,0 +1,8 @@
+# Design handoff bundle (reference only — not part of the served site)
+handoff/
+
+# Local preview tooling
+.claude/
+
+# OS cruft
+.DS_Store
