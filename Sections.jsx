@@ -170,7 +170,7 @@ const HowToUse = () => {
             How to use the AI image detector
           </h2>
           <p style={{ fontSize: 16, color: SC.body, lineHeight: 1.7 }}>
-            Check your image in 3 simple steps. Upload your image, run the AI detection tool, and get the result in seconds.
+            Check your image colors in 3 simple steps. Upload your image, run the AI detection tool, and get the result in seconds.
           </p>
         </div>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 24, marginBottom: 44 }}>
