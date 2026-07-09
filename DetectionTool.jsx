@@ -207,8 +207,11 @@ const DetectionTool = ({ demo = "auto" }) => {
     }}>
     
       <div style={{ display: "flex", justifyContent: "center", marginBottom: 18 }}><UploadGlyph /></div>
-      <div style={{ fontSize: 19, fontWeight: 500, color: C.navy, marginBottom: 6 }}>
-        Drag and drop your image here, or <span style={{ color: C.sky }}>browse files</span>
+      <div style={{ marginBottom: 14 }}>
+        <span style={btn.primary}>Upload an image</span>
+      </div>
+      <div style={{ fontSize: 16, fontWeight: 500, color: C.navy, marginBottom: 8 }}>
+        Or drag your image here
       </div>
       <div style={{ fontSize: 13, color: C.muted, lineHeight: 1.6 }}>
         Supported formats: JPG, PNG, WebP&nbsp;&nbsp;·&nbsp;&nbsp;Max file size: 10&nbsp;MB
@@ -376,6 +379,9 @@ const DetectionTool = ({ demo = "auto" }) => {
   return (
     <div style={card}>
       {fileInput}
+      <h2 style={{ fontSize: 24, fontWeight: 400, color: C.navy, lineHeight: 1.2, margin: "6px 4px 18px", textAlign: "center" }}>
+        Check your image for AI
+      </h2>
       <div style={{ height: 480, display: "flex", flexDirection: "column" }}>
         {stage}
       </div>

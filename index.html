@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Image Detection Tool — Cloudinary</title>
+<title>AI Image Detector</title>
+<meta name="description" content="Check if any image was created or modified by AI. Upload a photo to Cloudinary's free AI image detector — works on AI-generated and AI-edited images. No sign-up required.">
 <style>
 @font-face { font-family:'Inter'; src:url('fonts/Inter-VariableFont_slnt_wght.ttf') format('truetype'); font-weight:100 900; font-display:swap; }
 @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500&display=swap');
@@ -50,8 +51,8 @@ a { text-decoration: none; }
 // ── Top promo banner (matches the live Cloudinary header bar) ─────
 const TopBanner = () => (
   <div style={{ background: "#3F5FFF", color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", gap: 6, padding: "11px 30px", fontSize: 15, fontWeight: 300, lineHeight: 1.4, textAlign: "center" }}>
-    <span>🖼️ Scaling millions of product images? 💡 Automate, optimize, and deliver faster. 👉&nbsp;</span>
-    <a href="#" className="aid-banner-link" style={{ color: "#fff", fontWeight: 700, textTransform: "uppercase", textDecoration: "underline", letterSpacing: "0.03em", whiteSpace: "nowrap" }}>Talk to a Media Expert</a>
+    <span>🔍 Moderating millions of user images? 💡 Automate AI detection at scale. 👉&nbsp;</span>
+    <a href="https://cloudinary.com/contact" className="aid-banner-link" style={{ color: "#fff", fontWeight: 700, textTransform: "uppercase", textDecoration: "underline", letterSpacing: "0.03em", whiteSpace: "nowrap" }}>Talk to a Media Expert</a>
   </div>
 );
 
@@ -62,13 +63,13 @@ const Hero = () => (
       <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 10, marginBottom: 26, fontSize: 14, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.05em" }}>
         <a href="#" className="aid-crumb" style={{ color: "#0095FF", textDecoration: "none" }}>Tools</a>
         <span style={{ color: "rgba(255,255,255,0.38)" }}>/</span>
-        <span style={{ color: "#fff" }}>AI Content Detection</span>
+        <span style={{ color: "#fff" }}>AI Image Detector</span>
       </div>
       <h1 style={{ fontSize: 58, fontWeight: 300, lineHeight: 1.12, color: "#fff", letterSpacing: "-0.025em", marginBottom: 22 }}>
-        Detect AI-generated images
+        AI Image Detector
       </h1>
-      <p style={{ fontSize: 20, fontWeight: 400, lineHeight: 1.6, color: "rgba(255,255,255,0.66)", maxWidth: "none", margin: "-8px auto 0" }}>
-        Upload an image to check whether it was likely generated or modified with AI.
+      <p style={{ fontSize: 20, fontWeight: 400, lineHeight: 1.6, color: "rgba(255,255,255,0.66)", maxWidth: 760, margin: "-8px auto 0" }}>
+        Check if any image was created or modified by AI with our free online tool. Upload a photo and get an instant confidence score for AI generation and AI editing - no sign-up required.
       </p>
     </div>
   </section>
@@ -91,10 +92,12 @@ function App() {
         </div>
       </div>
 
-      <WhatWeCheck />
-      <WhenToUse />
-      <ModerationCTA />
+      <ApiSignupCTA />
+      <FreeToolCallout />
+      <WhyUse />
+      <HowToUse />
       <FAQ />
+      <RelatedTools />
       <Footer />
     </div>
   );
